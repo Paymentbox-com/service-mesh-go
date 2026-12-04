@@ -1,6 +1,6 @@
 # service-mesh-go
 
-This version implements the Service Mesh API Specification v0.4.0.
+This library implements the Service Mesh API Specification v0.5.0.
 
 service-mesh-go is the Go contract for the
 [Service Mesh API Specification](https://github.com/Paymentbox-com/service-mesh-api).
@@ -35,7 +35,7 @@ Requires Go 1.26 or newer. The module has no dependencies.
   `mesh.ConsumerGroupNone` is the value for no group.
 - The reserved metadata prefix `mesh.ReservedPrefix` (`Mesh-`).
 - The metadata keys the specification defines: `mesh.HandlerErrorKey`, `mesh.TimeoutKey`,
-  `mesh.DeadlineKey`, `mesh.DeliveryAttemptKey`, and `mesh.MessageIDKey`.
+  `mesh.DeadlineOffsetKey`, `mesh.DeadlineKey`, `mesh.DeliveryAttemptKey`, and `mesh.MessageIDKey`.
 - The errors defined by the specification: `mesh.ErrKindMismatch`,
   `mesh.ErrInvalidTarget`, and `mesh.ErrNoDeploymentGroup`.
 - The `mesh.Client` and `mesh.Runtime` interfaces.

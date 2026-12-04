@@ -162,9 +162,15 @@ const (
 	// milliseconds.
 	TimeoutKey = "Mesh-Timeout"
 
+	// DeadlineOffsetKey is set by the requesting transport on a request. The
+	// value is how much earlier than the timeout the handler's deadline
+	// falls, as a whole number of milliseconds. Absent means 0.
+	DeadlineOffsetKey = "Mesh-Deadline-Offset"
+
 	// DeadlineKey is set by the receiving transport on a message it hands to
 	// a handler. The value is when the handler's result stops mattering, in
-	// RFC 3339 with fractional seconds.
+	// RFC 3339 with fractional seconds. For a request it is the arrival time
+	// plus the timeout, minus the offset when the request carries one.
 	DeadlineKey = "Mesh-Deadline"
 
 	// DeliveryAttemptKey is set by the receiving transport on a message it
