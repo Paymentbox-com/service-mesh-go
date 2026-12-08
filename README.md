@@ -1,5 +1,8 @@
 # service-mesh-go
 
+> This repository has moved to [service-mesh/go](https://github.com/Paymentbox-com/service-mesh/tree/main/go) and is archived. The module is now
+> `github.com/Paymentbox-com/service-mesh/go`, and its releases are tagged `go/vX.Y.Z`.
+
 This library implements the Service Mesh API Specification v0.5.0.
 
 service-mesh-go is the Go contract for the
